@@ -1,5 +1,3 @@
-### Welcome to the TrailNapAlarm wiki!
-
 This page details the current project overview.
 
 ### Research:
