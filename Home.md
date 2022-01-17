@@ -13,7 +13,7 @@ Welcome to the TrailNapAlarm wiki!
     * Should be rechargeable over USB
 * May be two devices which should connect wirelessly
 
-These requirements are negotiable, and we can set them more specifically in our device specification report in Jan.
+These requirements are negotiable, and we can set them more specifically in our Project Proposal in Jan.
 
 
 ### Deliverables
