@@ -1,4 +1,4 @@
-### Citations
+### Referenced sources
 
 [1] Malhotra, Raman K. and Alon Y. Avidan. “Chapter 3 – Sleep Stages and Scoring Technique.” (2014).
 
