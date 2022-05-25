@@ -15,4 +15,4 @@ Welcome to the TrailNapAlarm wiki!
 
 
 
-View the current Project Overview [[here|Project-Overview]].
+View the initial Project Overview [[here|Project-Overview]].
