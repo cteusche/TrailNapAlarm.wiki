@@ -2,7 +2,7 @@ Welcome to the TrailNapAlarm wiki!
 
 ### System requirements (based on our Industry Sponsor's initial Project Proposal)
 
-“The goal of this project is to build a device that monitors a runner’s sleep and wakes them up after sleep stage N1, before they fall into a REM sleep pattern.”
+> “The goal of this project is to build a device that monitors a runner’s sleep and wakes them up after sleep stage N1, before they fall into a REM sleep pattern.”
 
 * Must detect different sleep stages.
 * Must reliably wake person after N1 but before REM stage
