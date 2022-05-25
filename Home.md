@@ -14,6 +14,6 @@ Welcome to the TrailNapAlarm wiki!
 * May be two devices which should connect wirelessly
 
 
-View the current Project Overview [[here|Current-Project-Overview]].
+View the current Project Overview [[here|Current-Project-Overview]]. This section is a summary of the research collected and work we have done on the project as of June 2022.
 
-View the initial Project Overview [[here|Initial-Project-Overview]].
+View the initial Project Overview [[here|Initial-Project-Overview]]. This section is a summary of the initial plan for the project in January 2022.
