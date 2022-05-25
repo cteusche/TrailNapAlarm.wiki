@@ -1,6 +1,6 @@
 ### Referenced sources
 
-[1] Malhotra, Raman K. and Alon Y. Avidan. “Chapter 3 – Sleep Stages and Scoring Technique.” (2014).
+[1] [Malhotra, Raman K. and Alon Y. Avidan. “Chapter 3 – Sleep Stages and Scoring Technique.” (2014).](http://www.fmed.edu.uy/sites/www.labsueno.fmed.edu.uy/files/9.Diagnostico-polisomnogr%C3%A1fico.pdf)
 
 [2] Hayashi M, Motoyoshi N, Hori T. Recuperative power of a short daytime nap with or without stage 2 sleep. Sleep. 2005 Jul;28(7):829-36. PMID: 16124661.
 
