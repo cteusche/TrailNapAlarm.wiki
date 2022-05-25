@@ -9,7 +9,7 @@ These signals are passed to a microcontroller within the headband to process and
 
 ### Table of Contents
 
-* System requirements
+* [System requirements](https://github.com/cteusche/TrailNapAlarm/wiki#system-requirements)
 * Summary of relevant research
 * Hardware design
 * Software design
