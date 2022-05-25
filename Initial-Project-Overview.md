@@ -1,4 +1,4 @@
-This page details the initial project overview.
+This page details the initial project overview from January 2022.
 
 ## Research
 
