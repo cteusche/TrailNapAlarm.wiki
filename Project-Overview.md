@@ -1,8 +1,8 @@
-This page details the current project overview.
+This page details the initial project overview.
 
 ### Research:
 
-3 paths of research for design planning:
+3 initial paths of research for design planning:
 
 
 
@@ -24,12 +24,12 @@ This page details the current project overview.
 * Prototype hardware
 * Data collection
     * Streaming data
-    * storage
+    * storage for later analysis
 3. DSP design
-* Handling streaming data to computer (for prototyping) and later for embedded
+* Handling streaming data to computer (for prototyping) and later for embedded device
 * using what we learn from (1) to make detection algorithms
 * Filtering and detection algorithms
-    * For static data
+    * For pre-recorded data
     * For real time data
     * How to implement on embedded systems
     * Kinds of expected noise
@@ -52,12 +52,12 @@ Device choices:
     * Uses easy to acquire components
     * Minimal EEG signals
     * headband:
-        * Two data points (FP1 and FP2 should be sufficient)
+        * Two electrode points for each datastream channel (FP1 and FP2 create one channel)
     * Records data for analysis
 * App that utilizes existing tech
     * Fitbit
     * Apple watch
-    * Some EEG headset
+    * Some EEG headset (openBCI)
 * Wearable watch-like device (single unit)
     * HRV, skin temp, SpO2 sensors
     * Limited accuracy
@@ -76,8 +76,10 @@ Hardware:
     * Minimize size, maximize processing power
     * Choose board for prototype, chip for product?
     * ESP32
+    * PiZero
+    * PocketBeagle
 * ADC
-    * Doesn’t need to be super fast (relatively)
+    * Doesn’t need to be super fast (relatively) ~200 Hz
 * Sensors
     * HRV/ECG
     * Skin temperature
@@ -122,7 +124,7 @@ Things we need for sure:
 
 
 
-* EEG probes
+* EEG probes/electrodes
 * ECG/EMG probes
 
 Things we may need:
@@ -130,5 +132,5 @@ Things we may need:
 
 
 * Components to build a cheap board:
-    * -AD 620 instrumentation amplifier (consider buying a spare)
-    * -3130 CMOS op amp (2)
+    * AD 620 instrumentation amplifier (consider buying a spare)
+    * 3130 CMOS op amp (2)
