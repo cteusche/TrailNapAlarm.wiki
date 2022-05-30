@@ -1,7 +1,12 @@
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/timeseries_stages.png|alt=spindles]]
 
+### YASA Sleep Staging Algorithm
+
 The sleep stage prediction of this device hinges on the [YASA sleep staging algorithm](https://github.com/raphaelvallat/yasa) developed by Raphael Vallat and Matthew P. Walker. Above is a visual representation of the output of using the YASA algorithm detecting sleep stages in one of our team members using the openBCI EEG recording hardware. The algorithm wasn't intended to be used in real time, so it's accuracy is somewhat diminished.
 
-Developers for this project should become familiar with the YASA library through it's comprehensive [Jupyter notebook tutorials](https://github.com/raphaelvallat/yasa/tree/master/notebooks). The project relies mainly on YASA's [SleepStaging class](https://raphaelvallat.com/yasa/build/html/generated/yasa.SleepStaging.html). This class takes a raw EEG dataset and initializes a sleep staging instance. This project makes use of the predict() and predict_proba() methods in order to get predictions of detected sleep stages.
+Developers for this project should become familiar with the YASA library through it's comprehensive [Jupyter notebook tutorials](https://github.com/raphaelvallat/yasa/tree/master/notebooks). The project relies mainly on YASA's [SleepStaging class](https://raphaelvallat.com/yasa/build/html/generated/yasa.SleepStaging.html). This class takes a raw EEG dataset and initializes a sleep staging instance. This project makes use of the predict() and predict_proba() methods in order to get predictions of detected sleep stages. These prediction algorithms require at least 5 minutes of EEG data.
 
-The raw dataset that is the main argument of the SleepStaging class is in the format of the "raw" object type defined in the [python MNE library](https://mne.tools/stable/index.html). 
+The raw dataset that is the main argument of the SleepStaging class is in the format of the "raw" object type defined in the [python MNE library](https://mne.tools/stable/index.html). This project has predefined functions for translating different forms of data storage formats into a raw object for analysis. They are located in the [buildRaw module](https://github.com/cteusche/TrailNapAlarm/blob/main/src/buildRaw.py). More information on the raw object and how to construct one can be found in the [MNE documentation on creating data structures from scratch](https://mne.tools/stable/auto_tutorials/simulation/10_array_objs.html).
+
+### Implementation in this project
+
