@@ -11,7 +11,7 @@ The raw dataset that is the main argument of the SleepStaging class is in the fo
 ### Implementation in this project
 
 Directory structure for data:
-
+```
 ├── src
 │   ├── python files
 ├── res
@@ -22,5 +22,6 @@ Directory structure for data:
 │   │   │   ├── currentsession
 │   │   │   │   ├── unread_epoch01.wav
 │   │   │   ├── prevsessions
+```
 
 When the PocketBeagle boots up, it runs a startup program that begins reading voltages from the ADC at a rate of 128 Hz and writes in 30 second increments using WAV format to the "currentsession" directory. The WAV format is efficient with storage space and includes the sample rate in the file. 
