@@ -1,3 +1,7 @@
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/timeseries_stages.png|alt=spindles]]
 
-The sleep stage prediction of this device hinges on the [YASA sleep staging algorithm](https://github.com/raphaelvallat/yasa) developed by Raphael Vallat and Matthew P. Walker.
+The sleep stage prediction of this device hinges on the [YASA sleep staging algorithm](https://github.com/raphaelvallat/yasa) developed by Raphael Vallat and Matthew P. Walker. Above is a visual representation of the output of using the YASA algorithm detecting sleep stages in one of our team members using the openBCI EEG recording hardware. The algorithm wasn't intended to be used in real time, so it's accuracy is somewhat diminished.
+
+Developers for this project should become familiar with the YASA library through it's comprehensive [Jupyter notebook tutorials](https://github.com/raphaelvallat/yasa/tree/master/notebooks). The project relies mainly on YASA's [SleepStaging class](https://raphaelvallat.com/yasa/build/html/generated/yasa.SleepStaging.html). This class takes a raw EEG dataset and initializes a sleep staging instance. This project makes use of the predict() and predict_proba() methods in order to get predictions of detected sleep stages.
+
+The raw dataset that is the main argument of the SleepStaging class is in the format of the "raw" object type defined in the [python MNE library](https://mne.tools/stable/index.html). 
