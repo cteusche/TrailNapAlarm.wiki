@@ -118,19 +118,3 @@ Three initial paths of research for design planning:
     * “Debrief” mode right after sleep where screen shows stats?
 
 
-## Parts:
-
-Things we need for sure:
-
-
-
-* EEG probes/electrodes
-* ECG/EMG probes
-
-Things we may need:
-
-
-
-* Components to build a cheap board:
-    * AD 620 instrumentation amplifier (consider buying a spare)
-    * 3130 CMOS op amp (2)
