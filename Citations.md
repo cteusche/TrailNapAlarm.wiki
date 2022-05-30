@@ -2,7 +2,7 @@
 
 [1] [Malhotra, Raman K. and Alon Y. Avidan. “Chapter 3 – Sleep Stages and Scoring Technique.” (2014).](http://www.fmed.edu.uy/sites/www.labsueno.fmed.edu.uy/files/9.Diagnostico-polisomnogr%C3%A1fico.pdf)
 
-[2] Hayashi M, Motoyoshi N, Hori T. Recuperative power of a short daytime nap with or without stage 2 sleep. Sleep. 2005 Jul;28(7):829-36. PMID: 16124661.
+[2] [Hayashi M, Motoyoshi N, Hori T. Recuperative power of a short daytime nap with or without stage 2 sleep. Sleep. 2005 Jul;28(7):829-36. PMID: 16124661.](https://pubmed.ncbi.nlm.nih.gov/16124661/)
 
 [3] Mitsukura Y, Fukunaga K, Yasui M, Mimura M. Sleep stage detection using only heart rate. Health Informatics J. 2020 Mar;26(1):376-387. doi: 10.1177/1460458219827349. Epub 2019 Feb 19. PMID: 30782049.
 
