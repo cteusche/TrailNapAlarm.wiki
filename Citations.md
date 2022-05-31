@@ -4,7 +4,7 @@
 
 [2] [Hayashi M, Motoyoshi N, Hori T. Recuperative power of a short daytime nap with or without stage 2 sleep. Sleep. 2005 Jul;28(7):829-36. PMID: 16124661.](https://pubmed.ncbi.nlm.nih.gov/16124661/)
 
-[3] Mitsukura Y, Fukunaga K, Yasui M, Mimura M. Sleep stage detection using only heart rate. Health Informatics J. 2020 Mar;26(1):376-387. doi: 10.1177/1460458219827349. Epub 2019 Feb 19. PMID: 30782049.
+[3] [Mitsukura Y, Fukunaga K, Yasui M, Mimura M. Sleep stage detection using only heart rate. Health Informatics J. 2020 Mar;26(1):376-387. doi: 10.1177/1460458219827349. Epub 2019 Feb 19. PMID: 30782049.](https://pubmed.ncbi.nlm.nih.gov/30782049/)
 
 [4] Agarwal N, Nagananda MS, Rahman SM, Sengupta A, Santhosh J, Anand S. Portable cost-effective EEG data acquisition system. J Med Eng Technol. 2011 Apr-May;35(3-4):185-90. doi: 10.3109/03091902.2011.560701. Epub 2011 Mar 16. PMID: 21406039.
 
