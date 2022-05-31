@@ -8,6 +8,11 @@ Electroencephalography (EEG) is the measurement of brain waves via electrical ac
 
 ### Sleep studies
 
+Sleep researchers have defined 4 main stages of the sleep cycle, which starts with a waking state, then N1, N2, N3, and REM (Rapid Eye Movement). 
+
+One of the most easily measurable signs of sleep stage EEG activity is the presence of sleep spindles. These sudden, short signals occur in stages 2 and 3 of sleep. They are recognizable by their sigma frequency band (11-16 Hz) which lasts for less than 3 seconds at a time. An example of sleep spindles detected by YASA is below.
+
+[[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/spindle_detect.png|alt=spindle_detection]]
 
 ### Low-noise instrument amplification
 
