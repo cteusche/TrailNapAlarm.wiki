@@ -11,7 +11,7 @@ YASA's sleep staging algorithm was developed using a tree-based gradient-boostin
 The raw dataset that is the main argument of the SleepStaging instance is in the format of the "raw" object type defined in the [python MNE library](https://mne.tools/stable/index.html). This project has predefined functions for translating different forms of data storage formats into a raw object for analysis. They are located in the [buildRaw module](https://github.com/cteusche/TrailNapAlarm/blob/main/src/buildRaw.py). More information on the raw object and how to construct one can be found in the [MNE documentation on creating data structures from scratch](https://mne.tools/stable/auto_tutorials/simulation/10_array_objs.html). MNE-python is an invaluable resource, and should be explored for further development of this project.
 
 ### PocketBeagle
-
+See [[PocketBeagle OS Page]]
 
 ### Analog to digital conversion
 
