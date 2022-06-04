@@ -25,7 +25,7 @@ systemd-analyze blame    # Check contribution by process.
 
 ## Custom boot image
 
-[Guide](http://www.blackpeppertech.com/pepper/tech-tree/boot-your-beaglebone-black-in-60-minutes/) to build custom Linux image for BB\*.
+[Guide](http://www.blackpeppertech.com/pepper/tech-tree/boot-your-beaglebone-black-in-60-minutes/) to build custom Linux image for BB?.
 
 ## Down-clock Pocket Beagle for less power draw
 
