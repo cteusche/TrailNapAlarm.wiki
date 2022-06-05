@@ -16,7 +16,9 @@ More information on the raw object and how to construct one can be found in the 
 
 ### Implementation in this project
 
-The flow chart to the right illustrates the basic data flow algorithm used in this device. 
+The flow chart to the right illustrates the basic data flow algorithm used in this device. The PocketBeagle startup routine begins a python program which starts receiving the data stream from the ADC. It writes from the buffer into WAV files in 30 second segments and continues until interrupted. Upon writing to a WAV file, it pipes the filename to the analysis.py program, which concatenates each WAV file it receives. YASA requires at least 5 minutes of data to run, so analysis.py needs at least 10 WAV files before it runs YASA. Since YASA was developed to work on a full night of sleep data, and because its sleep stage prediction of any single segment depends on the context of the segments before and after it, the predicted stage of any one segment is unreliable even after the required 5 minutes. 
+
+The predictions are more reliable once stage N2 sleep sets in, but without setting a minimum sleep duration, the program could still trigger prematurely based on unreliable predictions at the start. This is why a minimum nap time and an N2 threshold are built in to the program. Both of these values are set at the top of the analysis.py program and can be reset easily. The N2 threshold is the number of 30 second segments which are required to be detected as N2 stage before the program triggers the user to wake up. The program prevents counting any detected N2 stages before the minimum nap time, which minimizes the effect of unreliable predictions based on too little data.
 
 ### PocketBeagle
 See [[PocketBeagle OS]] wiki Page
