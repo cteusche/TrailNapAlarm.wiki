@@ -1,4 +1,3 @@
-## Licensing 
 
 This project makes use of the Yasa sleep detection algorithm, as well as the MNE library.
 
