@@ -14,7 +14,7 @@ More information on the raw object and how to construct one can be found in the 
 
 ### Implementation in this project
 
-
+<img align="right" src="res/figures/docFigs/dataFlowDiag.png">
 
 ### PocketBeagle
 See [[PocketBeagle OS]] wiki Page
