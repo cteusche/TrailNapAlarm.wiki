@@ -16,13 +16,13 @@ More information on the raw object and how to construct one can be found in the 
 
 ### Implementation in this project
 
-In studies of EEG signals, a recording is commonly segmented into 30 second periods called epochs. The predict() method of a SleepStaging instance outputs an array where each element is a string containing the sleep stage prediction for that epoch. The possible predicted strings are ['W', 'N1', 'N2', 'N3', 'R'] where 'W' means awake, 'N1', 'N2', 'N3' are N1, N2, and N3 stages of sleep, and 'R' is the Rapid Eye Movement (REM) stage. Even just 3 minutes of N2 sleep is associated with performance increases, while sleep inertia sets in after 30 minutes of sleep [[ [2] | Citations]].
-
 The flow chart to the right illustrates the basic data flow algorithm used in this device. The PocketBeagle startup routine begins a python program which starts receiving the data stream from the ADC. It writes from the buffer into WAV files in 30 second segments and continues until interrupted. Upon writing to a WAV file, it pipes the filename to the analysis.py program, which concatenates each WAV file it receives. YASA requires at least 5 minutes of data to run, so analysis.py needs at least 10 WAV files before it runs YASA. Since YASA was developed to work on a full night of sleep data, and because its sleep stage prediction of any single segment depends on the context of the segments before and after it, the predicted stage of any one segment is unreliable even after the required 5 minutes. 
+
+In studies of EEG signals, a recording is commonly segmented into 30 second periods called epochs. The predict() method of a SleepStaging instance outputs an array where each element is a string containing the sleep stage prediction for that epoch. The possible predicted strings are ['W', 'N1', 'N2', 'N3', 'R'] where 'W' means awake, 'N1', 'N2', 'N3' are N1, N2, and N3 stages of sleep, and 'R' is the Rapid Eye Movement (REM) stage. Even just 3 minutes of N2 sleep is associated with performance increases, while sleep inertia sets in after 30 minutes of sleep [[ [2] | Citations]]. Using this, we can set a threshold to wake a person up, and a maximum nap limit in case the threshold is not met.
 
 The predictions are more reliable once stage N2 sleep sets in, but without setting a minimum sleep duration, the program could still trigger prematurely based on unreliable predictions at the start. This is why a minimum nap time and an N2 threshold are built in to the program. Both of these values are set at the top of the analysis.py program and can be reset easily. The N2 threshold is the number of 30 second segments which are required to be detected as N2 stage before the program triggers the user to wake up. The program prevents counting any detected N2 stages before the minimum nap time, which minimizes the effect of unreliable predictions based on too little data.
 
-<img width="600" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/algo_results.png">
+<img width="800" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/algo_results.png">
 
 ### PocketBeagle
 See [[PocketBeagle OS]] wiki Page
