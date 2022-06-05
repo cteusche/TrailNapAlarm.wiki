@@ -46,6 +46,12 @@ Bandpass 0.16 Hz - 47 Hz. Gain of 26.
 > Designed with "TLC274, which is a quad amplifier with high impedance
 and low noise."
 
+Each stage of the 2nd order filter has a calculated gain of 26, and a measured gain of 22.
+
+### Driven Right Leg circuit (DRL)
+
+A driven right leg circuit is used in biomedical devices to reduce common-mode interference. In this device, the DRL is connected between the RG pins of the AD620 and the earlobe of the user. This connection reduces the effects of electromagnetic interference, such as power line noise. The connection to the body can be placed elsewhere, but this device was tested with an earclip.
+
 ### Clamping voltage range
 
 Use diodes to limit signal voltage to ±0.9V with diodes.
