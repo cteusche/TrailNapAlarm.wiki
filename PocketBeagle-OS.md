@@ -12,8 +12,17 @@ Script to setup route `/root/internetOverUSB`.
 
 ```sh
 sudo /root/internetOverUSB
+pip3 install Adafuit-BBIO yasa
+
+#apt update  # Update list of packages.
 ```
 
+## Setup Required Libraries on PocketBeagle
+
+```sh
+sudo -s # Open root console.
+
+```
 
 ## Service to run code on boot
 
