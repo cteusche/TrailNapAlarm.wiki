@@ -20,7 +20,7 @@ The flow chart to the right illustrates the basic data flow algorithm used in th
 
 The predictions are more reliable once stage N2 sleep sets in, but without setting a minimum sleep duration, the program could still trigger prematurely based on unreliable predictions at the start. This is why a minimum nap time and an N2 threshold are built in to the program. Both of these values are set at the top of the analysis.py program and can be reset easily. The N2 threshold is the number of 30 second segments which are required to be detected as N2 stage before the program triggers the user to wake up. The program prevents counting any detected N2 stages before the minimum nap time, which minimizes the effect of unreliable predictions based on too little data.
 
-<img width="700" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/algo_results.png">
+<img width="600" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/algo_results.png">
 
 ### PocketBeagle
 See [[PocketBeagle OS]] wiki Page
