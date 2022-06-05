@@ -2,6 +2,19 @@
 
 Device is running Linux.
 
+## Setup and SD card.
+
+## Share Internet Over USB
+
+[Guide](https://ofitselfso.com/BeagleNotes/HowToConnectPocketBeagleToTheInternetViaUSB.php) to setup connection internet sharing on the PC.
+
+Script to setup route `/root/internetOverUSB`.
+
+```sh
+sudo /root/internetOverUSB
+```
+
+
 ## Service to run code on boot
 
 [Instructions](https://stackoverflow.com/questions/28854705/executing-a-script-on-startup-using-beaglebone-black) to setup a service to run on startup.
