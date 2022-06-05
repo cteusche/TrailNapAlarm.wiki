@@ -12,7 +12,7 @@ The raw dataset that is the main argument of the SleepStaging instance is in the
 
 More information on the raw object and how to construct one can be found in the [MNE documentation on creating data structures from scratch](https://mne.tools/stable/auto_tutorials/simulation/10_array_objs.html). MNE-python is an invaluable resource, and should be explored for further development of this project.
 
-<img align="right" width="250" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/dataFlowDiag.png">
+<img align="right" width="270" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/dataFlowDiag.png">
 
 ### Implementation in this project
 
