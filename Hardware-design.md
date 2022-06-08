@@ -34,9 +34,7 @@ The amplification circuit was chosen based on a research paper detailing a "port
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/portableEEG_diag.png|alt=schematic]]
 
 
-The AD620 Low-Noise Instrument Amplifier has a small profile, low power consumption, and low input bias current, which makes it useful for biomedical devices. The datasheet shows an example of it's use in an ECG system, similar to ours:
-
-[[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/AD620_example.png|alt=ad620]]
+The AD620 Low-Noise Instrument Amplifier has a small profile, low power consumption, and low input bias current, which makes it useful for biomedical devices.
 
 As implemented in the circuit above, the AD620 has a gain of 23.
 
@@ -50,7 +48,9 @@ Each stage of the 2nd order filter has a calculated gain of 26.
 
 ### Driven Right Leg circuit (DRL)
 
-A driven right leg circuit is used in biomedical devices to reduce common-mode interference. In this device, the DRL is connected between the RG pins of the AD620 and the earlobe of the user. This connection reduces the effects of electromagnetic interference, such as power line noise. The connection to the body can be placed elsewhere, but this device was tested with an earclip.
+A driven right leg circuit is used in biomedical devices to reduce common-mode interference. In this device, the DRL is connected between the RG pins of the AD620 and the earlobe of the user. This connection reduces the effects of electromagnetic interference, such as power line noise. The connection to the body can be placed elsewhere, but this device was tested with an earclip. The datasheet for the AD620 shows an example of it's use in an ECG system, similar to ours:
+
+[[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/AD620_example.png|alt=ad620]]
 
 ### Clamping voltage range
 
