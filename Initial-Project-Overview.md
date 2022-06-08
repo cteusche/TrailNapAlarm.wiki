@@ -26,11 +26,11 @@ Three initial paths of research for design planning:
     * Streaming data
     * storage for later analysis
 #### 3. DSP design
-* Handling streaming data to computer (for prototyping) and later for embedded device
+* Handling streaming data to laptop(for prototyping) and later for embedded device
 * using what we learn from (1) to make detection algorithms
 * Filtering and detection algorithms
     * For pre-recorded data
-    * For real time data
+    * For real-time data
     * How to implement on embedded systems
     * Kinds of expected noise
 * Event design
@@ -52,7 +52,7 @@ Three initial paths of research for design planning:
     * Uses easy to acquire components
     * Minimal EEG signals
     * headband:
-        * Two electrode points for each datastream channel (FP1 and FP2 create one channel)
+        * Two electrode points for each data stream channel (FP1 and FP2 create one channel)
     * Records data for analysis
 * App that utilizes existing tech
     * Fitbit
@@ -61,7 +61,7 @@ Three initial paths of research for design planning:
 * Wearable watch-like device (single unit)
     * HRV, skin temp, SpO2 sensors
     * Limited accuracy
-* Wearable device around head (single unit)
+* Wearable device around the head (single unit)
     * HRV, skin temp, SpO2, EEG, EOG
     * Bulky
 * Wearable head/wrist devices (two units)
@@ -110,11 +110,11 @@ Three initial paths of research for design planning:
     * Develop algorithms/filters in python, implement with C++ on chip
 * GUI
     * No user interaction, but possibly a rotating display of information?
-    * Statistics displayed in real time?
+    * Statistics displayed in real-time?
 * Does the device have modes?
     * “Sleep” mode when it detects the runner is active
     * “Awake” mode when it detects the runner is resting
     * “Active” mode when it detects they are in a sleep stage
-    * “Debrief” mode right after sleep where screen shows stats?
+    * “Debrief” mode right after sleep where a screen shows stats?
 
 
