@@ -34,11 +34,11 @@ The amplification circuit was chosen based on a research paper detailing a "port
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/portableEEG_diag.png|alt=schematic]]
 
 
-### Initial Amplification and Noise Removal
+The AD620 Low-Noise Instrument Amplifier has a small profile, low power consumption, and low input bias current, which makes it useful for biomedical devices. The datasheet shows an example of it's use in an ECG system, similar to ours:
 
-`AD620`
+[[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/AD620_example.png|alt=ad620]]
 
-Gain of 23.
+As implemented in the circuit above, the AD620 has a gain of 23.
 
 ### Filtering and Additional Amplification
 
@@ -46,7 +46,7 @@ Bandpass 0.16 Hz - 47 Hz. Gain of 26.
 > Designed with "TLC274, which is a quad amplifier with high impedance
 and low noise."
 
-Each stage of the 2nd order filter has a calculated gain of 26, and a measured gain of 22.
+Each stage of the 2nd order filter has a calculated gain of 26.
 
 ### Driven Right Leg circuit (DRL)
 
