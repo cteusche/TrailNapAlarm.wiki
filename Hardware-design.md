@@ -7,11 +7,11 @@ We provide the following supply rails.
 - 10.0 V  V+   Positive Rail   (Exact Value TBD)
 -  5.0 V  Vg   Virtual Ground
 -  1.8 V  Vref Reference for shifter.
--  5.7 V  Vref Reference for positive shifter. (needed since BBP GND at 5 V).
+-  5.7 V  Vref Reference for positive shifter. (needed since PBB GND at 5 V).
 
-### Problems with the PocketBeagle Power
+### Problems with the PBB Power
 
-PocketBeagle board ground is at 5V relative to supply ground. PocketBeagle Vcc is at 8.3 V relative to supply ground. This makes mixing the grounds while charging difficult. We are unable to merge the PocketBeagle ground and the supply ground. Probably this will go away when portable.
+PBB's ground is at 5V relative to supply ground. PBB's Vcc is at 8.3 V relative to supply ground. This makes mixing the grounds while charging difficult. We are unable to merge the PBB ground and the supply ground. Probably this will go away when portable.
 
 https://forum.beagleboard.org/t/pocketbeagle-power-problems/2250
 
@@ -79,7 +79,7 @@ On function generator output a Sin wave 3 Vpp and sweep frequency over 1 Hz - 47
 
 ### Sampling data ADS1115 ADC
 
-- PocketBeagle 3.3v supply powers the ADC
+- PBB 3.3v supply powers the ADC
 - LDO for 1.65V reference connected to circuit ground.
 - Diodes on the ASD1115 chip can handle GND-0.3 and VCC+0.3 with total range (3.3+0.3+0.3)/2 = ±1.95
 - For onboard ADC use ±0.9V setup.
@@ -96,6 +96,6 @@ On function generator output a Sin wave 3 Vpp and sweep frequency over 1 Hz - 47
 **Todo**
 
 ## Term Definitions
-- BBP :: Beagle Pocket
+- PBB :: PocketBeagle Board
 - Vpp :: Voltage Peak to Peak
 
