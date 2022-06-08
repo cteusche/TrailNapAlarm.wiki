@@ -75,9 +75,9 @@ Capacitor choice matters most at low frequencies as they get attenuated more. To
 
 On function generator output a Sin wave 3 Vpp and sweep frequency over 1 Hz - 47 Hz range. Function Generator inputs into Limiter stage. Check that Vpp is not degraded. Probe/Mirror output of function generator. Probe output of clamper stage. Load [setup file](https://github.com/cteusche/TrailNapAlarm/blob/main/openchoice/TestCheckClamperOutput.set) into scope. Zoom in range for long frequencies.
 
-![Clamper Ouptut with 30 Hz wave](https://github.com/cteusche/TrailNapAlarm/blob/main/openchoice/TestCheckClamperOutput.bmp)
+![Clamper Output with 30 Hz wave](https://github.com/cteusche/TrailNapAlarm/blob/main/openchoice/TestCheckClamperOutput.bmp)
 
-### Samplig data ADS1115 ADC
+### Sampling data ADS1115 ADC
 
 - PocketBeagle 3.3v supply powers the ADC
 - LDO for 1.65v reference connected to circuit ground.
