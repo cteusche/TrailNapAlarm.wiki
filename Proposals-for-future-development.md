@@ -1,8 +1,20 @@
 ### Unfinished sections of current design
 
+* Setting up the charging circuit with batteries and testing it with the prototype
+
+* Developing a single PCB layout for the full design and building it
+
+* Designing housing for the device to be worn
+
+* Testing the effectiveness of the algorithm in waking up a person at an optimal time
+
+* Testing power consumption
+
+* Testing the robustness of design in the field
 
 ### Known issues with current design
 
+The various power supply voltages needed for the different sections of the circuit will need some work to consolidate for a portable device. Adapting something like the [supply circuitry on the openBCI cyton board](https://docs.openbci.com/Cyton/CytonSpecs/#openbci-cyton-board-circuit-schematic) might be the way to go.
 
 ### Alternative methods
 
