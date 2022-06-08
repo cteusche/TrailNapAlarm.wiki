@@ -24,6 +24,8 @@ The predictions are more reliable once stage N2 sleep sets in, but without setti
 
 <img width="800" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/algo_results.png">
 
+A description of each python program file can be found under [src/readme.md](https://github.com/cteusche/TrailNapAlarm/blob/main/src/readme.md)
+
 ### PocketBeagle
 See [[PocketBeagle OS]] wiki Page
 
