@@ -17,7 +17,7 @@ Non-Rapid-Eye-Movement (NREM) sleep is divided into 3 (sometimes 4) sleep stages
 <img width="650" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/EEG.png">
 
 
-One of the most easily measurable signs of sleep stage EEG activity is the presence of sleep spindles. These sudden, short signals occur in stages 2 and 3 of sleep. They are recognizable by their sigma frequency band (11-16 Hz) which lasts for less than 3 seconds at a time. An example of sleep spindles detected by YASA is below.
+One of the most easily measurable signs of sleep stage EEG activity is the presence of sleep spindles. These sudden, short signals occur in stages 2 and 3 of sleep. They are recognizable by their sigma frequency band (11-16 Hz) which lasts for less than 3 seconds at a time. An example of sleep spindles detected by YASA [[[5]|Citations]] is below.
 
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/spindledetect.png|alt=spindle_detection]]
 
