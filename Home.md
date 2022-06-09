@@ -13,6 +13,7 @@ These signals are passed to a microcontroller within the headband to process and
 * [[Summary of relevant research]]
 * [[Hardware design]]
 * [[Software design]]
+* [[Results]]
 * [[Testing|Testing]]
 * [[Proposals for future development]]
 
