@@ -26,6 +26,8 @@ We intended to have a method of easily installing the required software to the P
 
 * [Using Docker on Beaglebone Black](https://community.element14.com/members-area/personalblogs/b/blog/posts/using-docker-on-beaglebone-black)
 
+* [Install Docker Engine on Debian](https://docs.docker.com/engine/install/debian/)
+
 ### Alternative methods
 
 As discussed in the [[Summary of relevant research]] section, heart-rate monitoring has become a viable alternative method for sleep stage detection. We found a couple of python libraries developed for this:
