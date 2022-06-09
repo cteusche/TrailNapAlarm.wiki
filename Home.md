@@ -1,4 +1,5 @@
 Welcome to the TrailNapAlarm wiki!
+![image](https://user-images.githubusercontent.com/1904795/172957856-f6a0d770-64ad-4703-907d-7a50567f1760.png)
 
 ### Executive Summary
 
