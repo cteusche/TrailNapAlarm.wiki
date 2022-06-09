@@ -20,7 +20,7 @@ https://forum.beagleboard.org/t/pocketbeagle-power-problems/2250
 https://learn.bela.io/using-bela/bela-techniques/powering-bela/
 > If you want the LiPo battery to recharge while the board is powered over USB, you additionally have to connect a 10k resistor between P2.15 and P2.16. To check the battery is charging
 
-Note: If Vg is at 3.6 then ADC will be safe during initialization.
+Note: If Vg is at 3.6V then ADC will be safe during initialization.
 
 Note: Previous design LT1117 needs a 10V input range to function. LM317 is better.
 
