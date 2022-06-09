@@ -22,8 +22,6 @@ https://learn.bela.io/using-bela/bela-techniques/powering-bela/
 
 Note: If Vg is at 3.6 then ADC will be safe during initialization.
 
-Todo: Replace supply output capacitors with smaller values?
-
 Note: Previous design LT1117 needs a 10V input range to function. LM317 is better.
 
 
