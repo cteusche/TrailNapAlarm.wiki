@@ -21,6 +21,7 @@
     * Parts list and BoM
     * User manual for getting started with using this design
     * [[Summaries of relevant research|Summary of relevant research]] and [[proposals for future development|Proposals for future development]]
+    * Final report for the project
 
 ### Results of testing
 
