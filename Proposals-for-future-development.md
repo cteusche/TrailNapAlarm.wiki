@@ -20,7 +20,7 @@ The various power supply voltages needed for the different sections of the circu
 
 ### Alternative methods
 
-As discussed in the [Summary of relevant research] section, heart-rate monitoring has become a viable alternative method for sleep stage detection. We found a couple of python libraries developed for this:
+As discussed in the [[Summary of relevant research]] section, heart-rate monitoring has become a viable alternative method for sleep stage detection. We found a couple of python libraries developed for this:
 
 * [Sleep stage prediction with raw acceleration and photoplethysmography heart rate data derived from a consumer wearable device](https://academic.oup.com/sleep/article/42/12/zsz180/5549536)
     * Their github includes an implementation on Apple Watch: https://github.com/ojwalch/sleep_classifiers
