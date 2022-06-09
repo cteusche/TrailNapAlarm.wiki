@@ -11,7 +11,7 @@ We provide the following supply rails.
 
 ### Problems with the PBB Power
 
-PBB's ground is at 5V relative to supply ground. PBB's Vcc is at 8.3 V relative to supply ground. This makes mixing the grounds while charging difficult. We are unable to merge the PBB ground and the supply ground. Probably this will go away when portable.
+PBB's ground is at 5V relative to supply ground when connected by USB to a desktop computer. PBB's Vcc is at 8.3 V relative to supply ground. This makes mixing the grounds while charging difficult. We are unable to merge the PBB ground and the supply ground. Probably this will go away when portable.
 
 https://forum.beagleboard.org/t/pocketbeagle-power-problems/2250
 
