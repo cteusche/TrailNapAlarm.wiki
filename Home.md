@@ -33,6 +33,6 @@ Based on our Industry Sponsor's initial Project Proposal
 
 ### Project Overviews
 
-View the [[current Project Overview here|Current-Project-Overview]]. This section is a summary of the research collected and work we have done on the project as of June 2022.
+View the [[results|Results]] of the project as of June 2022.
 
 View the [[initial Project Overview here|Initial-Project-Overview]]. This section is a summary of the initial plan for the project in January 2022.
