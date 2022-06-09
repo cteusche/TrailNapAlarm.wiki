@@ -46,7 +46,7 @@ Each stage of the 2nd order filter has a calculated gain of 26.
 
 ### Driven Right Leg circuit (DRL)
 
-A driven right leg circuit is used in biomedical devices to reduce common-mode interference. In this device, the DRL is connected between the RG pins of the AD620 and the earlobe of the user. This connection reduces the effects of electromagnetic interference, such as power line noise. The connection to the body can be placed elsewhere, but this device was tested with an ear clip. The datasheet for the AD620 shows an example of its use in an ECG system, similar to ours:
+A driven right leg circuit is used in biomedical devices to reduce common-mode interference. In this device, the DRL is connected between the RG pins of the AD620 and an earlobe of the user. This connection reduces the effects of electromagnetic interference, such as power line noise. The connection to the body can be placed elsewhere, but this device was tested with an ear clip. The datasheet for the AD620 shows an example of its use in an ECG system, similar to ours:
 
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/AD620_example.png|alt=ad620]]
 
