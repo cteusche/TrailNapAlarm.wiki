@@ -12,7 +12,9 @@ Originally heart-rate monitoring was considered a potential method for sleep sta
 
 ### Sleep studies
 
-Non-Rapid-Eye-Movement (NREM) sleep is divided into 3 (sometimes 4) sleep stages, which progress from drowsiness into deep sleep before switching into REM sleep. These stages are accompanied by a series of frequency changes through dominant Alpha (8 - 12 Hz), Beta (12 - 38Hz), Theta (3 - 8Hz), and Delta (0.5 - 3Hz) waves. Stage 1 NREM sleep is best characterized by being easy to wake from and a reduction of Alpha waves in adults. As drowsiness deepens, the slow wave activity grows. At the transition between stages 1 and 2, the phenomena of vertex waves and sleep spindles will occur. At stage 2, eye movement will cease, low frequencies will dominate, and K-complex components will be present. Stage 3 will be denoted by the increasing presence of Delta waves. 
+<img align="right" width="650" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/EEG.png">
+
+Non-Rapid-Eye-Movement (NREM) sleep is divided into 3 (sometimes 4) sleep stages, which progress from drowsiness into deep sleep before switching into REM sleep. These stages are accompanied by a series of frequency changes through dominant Alpha (8 - 12 Hz), Beta (12 - 38Hz), Theta (3 - 8Hz), and Delta (0.5 - 3Hz) waves. Stage 1 NREM sleep is best characterized by being easy to wake from and a reduction of Alpha waves in adults. As drowsiness deepens, the slow wave activity grows. At the transition between stages 1 and 2, the phenomena of vertex waves and sleep spindles will occur. At stage 2, eye movement will cease, low frequencies will dominate, and K-complex components will be present. Stage 3 will be denoted by the increasing presence of Delta waves.
 
 Research in sleep shows that 20 minute naps are more effective for performance than longer naps, and that sleep inertia occurs after 30 minutes. It also shows that stage 2 has a significant effect on restorative effects, and that at least 3 minutes of stage 2 sleep can be beneficial to performance recovery [[[2]|Citations]].
 
