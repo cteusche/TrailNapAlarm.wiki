@@ -20,7 +20,7 @@ The various power supply voltages needed for the different sections of the circu
 
 We were having issues with debian on the PocketBeagle that resulted in the shared internet connection over USB ceasing to function, which prevented our ability find a streamlined set of dependencies on which to run our software.
 
-We intended to have a method of easily installing the required software to the PocketBeagle in the same way that mini-forge easily installs the required libraries for development on the computer, as detailed in the readme file. An alternative method for this could be to utilize Docker and build a pre-made container for the system which would work on any system that can run the Docker application. There are some resources that indicate this might work for this situation:
+We intended to have a method of easily installing the required software to the PocketBeagle in the same way that mini-forge easily installs the required libraries for development on the computer, as detailed in the readme file under Project Status. An alternative method for this could be to utilize Docker and build a pre-made container for the system which would work on any system that can run the Docker application. There are some resources that indicate this might work for this situation:
 
 * [Tutorial: Docker on Embedded Systems (Raspberry Pi & Beagleboard)](https://lemariva.com/blog/2018/05/tutorial-docker-on-embedded-systems-raspberry-pi-beagleboard)
 
@@ -39,5 +39,5 @@ As discussed in the [[Summary of relevant research]] section, heart-rate monitor
 
 ### Further research and development
 
-MNE-python has many advanced functions for brain wave analysis. One avenue for noise suppression that we looked at was using signal space projection. Signal space projection is a way of estimating the noise profile that you are trying to reject in order to increase the signal to noise ratio. There are two general ways to implement this: creating a projection of the "empty room" noise, such as recording the device while it is not being worn, or creating a projection based on signal artifacts you want to suppress, such as heartbeat, or eye movement. The [MNE website has much more information on how to implement these methods](https://mne.tools/stable/auto_tutorials/preprocessing/45_projectors_background.html).
+MNE-python has many advanced functions for brain wave analysis. One avenue for noise suppression that we looked at was using signal space projection. Signal space projection is a way of estimating the noise profile that you are trying to reject in order to increase the signal-to-noise ratio. There are two general ways to implement this: creating a projection of the "empty room" noise, such as recording the device while it is not being worn; or creating a projection based on signal artifacts you want to suppress, such as heartbeat, or eye movement. The [MNE website has much more information on how to implement these methods](https://mne.tools/stable/auto_tutorials/preprocessing/45_projectors_background.html).
 
