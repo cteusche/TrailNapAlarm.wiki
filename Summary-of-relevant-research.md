@@ -41,3 +41,9 @@ The amplification of electric potential across the skin to monitor EEG signals p
 These constraints are explained in further detail on [Bitbrain's website about EEG amplifiers](https://www.bitbrain.com/blog/eeg-amplifier).
 
 Bitbrain also has [an article detailing the use of dry-electrodes](https://www.bitbrain.com/blog/how-to-select-dry-eeg-headset), which is a helpful summary of relevant information.
+
+This project used passive electrodes, testing with adhesive "wet" electrodes and then with dry electrodes. Future development could look into the use of active electrodes, which could get a better fidelity signal.
+
+* [Pre-amplifier Design for Active Electrodes in Single-Channel EEG Applications](https://kth.diva-portal.org/smash/get/diva2:1231997/FULLTEXT01.pdf) (pdf link)
+
+* [Evaluation of a Low-cost and Low-noise Active Dry Electrode for Long-term Biopotential Recording](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5156995/)
