@@ -8,19 +8,19 @@
     * ADC sends digital signal to PocketBeagle at specified sample rate
     * PocketBeagle receives digital signal and writes to storage in specified format
 
-* Functioning offline analysis software:
+* Functioning offline [analysis software](https://github.com/cteusche/TrailNapAlarm/tree/main/src):
     * Offline, since it hasn't been tested on the full device yet
     * Receives filepath in format specified by the functioning prototype
     * Performs analysis in simulated real time
     * Output is reasonable and similar to output obtained from using the openBCI cyton board
 
-* kiCAD design files for a full PCB of the prototype
+* [kiCAD design files](https://github.com/cteusche/TrailNapAlarm/tree/main/kicad) for a full PCB of the prototype
 
 * Documentation 
-    * Design details of the software and hardware
+    * Design details of the [[software|Software design]] and [[hardware|Hardware design]]
     * Parts list and BoM
     * User manual for getting started with using this design
-    * Summaries of relevant research to continue development
+    * [[Summaries of relevant research|Summary of relevant research]] and [[proposals for future development|Proposals for future development]]
 
 ### Results of testing
 
