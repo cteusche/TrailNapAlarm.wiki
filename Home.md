@@ -11,11 +11,15 @@ These signals are passed to a microcontroller within the headband to process and
 
 * [System requirements](https://github.com/cteusche/TrailNapAlarm/wiki#system-requirements)
 * [[Summary of relevant research]]
+* [[Initial project overview|Initial Project Overview]]
 * [[Hardware design]]
 * [[Software design]]
+* [[PocketBeagle OS]]
 * [[Results]]
 * [[Testing|Testing]]
 * [[Proposals for future development]]
+* [[Licenses]]
+* [[Citations]]
 
 ### System requirements 
 Based on our Industry Sponsor's initial Project Proposal
