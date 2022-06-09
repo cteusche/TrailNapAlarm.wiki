@@ -1,5 +1,6 @@
 Welcome to the TrailNapAlarm wiki!
-![image](https://user-images.githubusercontent.com/1904795/172957856-f6a0d770-64ad-4703-907d-7a50567f1760.png)
+
+![EEG Amplifier Circuit](https://user-images.githubusercontent.com/1904795/172957979-e0650c91-3544-49ab-8cf0-d9d5cec7f971.png)
 
 ### Executive Summary
 
