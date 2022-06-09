@@ -1,6 +1,8 @@
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/CapstoneEEGL0_L1.png|alt=blockdiag]]
 
-## Power Supply Rails
+## Breadboard prototype
+
+### Power Supply Rails
 
 We provide the following supply rails.
 - 12.0 V  Vbat                 (Exact Value TBD)
@@ -26,6 +28,8 @@ Note: Previous design LT1117 needs a 10V input range to function. LM317 is bette
 
 
 ## Amplification circuit
+
+![EEG Amplifier Circuit](https://user-images.githubusercontent.com/1904795/172957979-e0650c91-3544-49ab-8cf0-d9d5cec7f971.png)
 
 The amplification circuit was chosen based on a research paper detailing a "portable cost-effective EEG data acquisition system" [[[4]|Citations]]. The circuit has a total gain of 15548 and a second-order analog filter with a bandpass between 0.16 Hz and 47 Hz.
 
@@ -89,11 +93,7 @@ On function generator output a Sin wave 3 Vpp and sweep frequency over 1 Hz - 47
 - NPN Transistor 2222N
 - 2x 1kΩ
 
-### Vibration Motor
 
-**Todo**
 
-## Term Definitions
-- PBB :: PocketBeagle Board
-- Vpp :: Voltage Peak to Peak
+
 
