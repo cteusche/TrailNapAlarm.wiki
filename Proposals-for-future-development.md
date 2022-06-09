@@ -1,4 +1,4 @@
-### Unfinished sections of current design
+### Unfinished sections of the current design
 
 * Getting an installation setup working to build the project onto the PocketBeagle
 
