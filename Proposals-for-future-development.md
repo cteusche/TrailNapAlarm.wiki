@@ -1,8 +1,10 @@
 ### Unfinished sections of current design
 
+* Getting an installation setup working to build the project onto the PocketBeagle
+
 * Setting up the charging circuit with batteries and testing it with the prototype
 
-* Developing a single PCB layout for the full design and building it
+* Building the final PCB design from kiCAD gerber files
 
 * Designing housing for the device to be worn
 
