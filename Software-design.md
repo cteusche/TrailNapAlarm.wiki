@@ -26,7 +26,7 @@ In the figure below, each row is an iteration in the analysis.py program loop, w
 
 <img width="800" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/algo_results.png">
 
-The above results are from running sleep EEG data collected with the openBCI device through our software's implementation of YASA. A comparison of this result with one from using our own prototype can be found in the [[results section|Results]]. This visualization helps us see the volatility in YASA's predictions given a short dataset with little context on which to run. For instance, for the first epoch of the first row in the openBCI recording, the predicted sleep stage is 'N1', while for the same epoch in row 2, the predicted sleep stage is 'W' for awake, which is what we would expect for the beginning of a recording. This why the software was written to only start counting detected 'N2' stages after a certain minimum sleep duration, and to not count detected 'N2' stages after a certain buffer limit. Constraining the counted predictions to the latter half of the middle prevents more unreliable predictions from affecting YASA's accuracy.
+The above results are from running sleep EEG data collected with the openBCI device through our software's implementation of YASA. A comparison of this result with one from using our own prototype can be found in the [[results section|Results]].
 
 A description of each python program file can be found under [src/readme.md](https://github.com/cteusche/TrailNapAlarm/blob/main/src/readme.md)
 
