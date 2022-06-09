@@ -1,7 +1,5 @@
 Welcome to the TrailNapAlarm wiki!
 
-![EEG Amplifier Circuit](https://user-images.githubusercontent.com/1904795/172957979-e0650c91-3544-49ab-8cf0-d9d5cec7f971.png)
-
 ### Executive Summary
 
 The purpose of this project was to design and test a wearable device which can monitor the wearer’s stages of sleep and wake them from a short (10-20 minute) nap after N1 stage sleep, but before REM. This requirement puts the optimal time of awakening during the N2 stage of sleep [[[2]|Citations]].
