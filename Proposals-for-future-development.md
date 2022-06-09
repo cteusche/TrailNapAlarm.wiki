@@ -18,6 +18,14 @@
 
 The various power supply voltages needed for the different sections of the circuit will need some work to consolidate for a portable device. Adapting something like the [supply circuitry on the openBCI cyton board](https://docs.openbci.com/Cyton/CytonSpecs/#openbci-cyton-board-circuit-schematic) might be the way to go.
 
+We were having issues with debian on the PocketBeagle that resulted in the shared internet connection over USB ceasing to function, which prevented our ability find a streamlined set of dependencies on which to run our software.
+
+We intended to have a method of easily installing the required software to the PocketBeagle in the same way that mini-forge easily installs the required libraries for development on the computer, as detailed in the readme file. An alternative method for this could be to utilize Docker and build a pre-made container for the system which would work on any system that can run the Docker application. There are some resources that indicate this might work for this situation:
+
+* [Tutorial: Docker on Embedded Systems (Raspberry Pi & Beagleboard)](https://lemariva.com/blog/2018/05/tutorial-docker-on-embedded-systems-raspberry-pi-beagleboard)
+
+* [Using Docker on Beaglebone Black](https://community.element14.com/members-area/personalblogs/b/blog/posts/using-docker-on-beaglebone-black)
+
 ### Alternative methods
 
 As discussed in the [[Summary of relevant research]] section, heart-rate monitoring has become a viable alternative method for sleep stage detection. We found a couple of python libraries developed for this:
