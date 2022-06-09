@@ -15,6 +15,7 @@
     * Output is reasonable and similar to the output obtained from using the openBCI cyton board
 
 * [kiCAD design files](https://github.com/cteusche/TrailNapAlarm/tree/main/kicad) for a full PCB of the prototype
+    * Has not been tested
 
 * Documentation 
     * Design details of the [[software|Software design]] and [[hardware|Hardware design]]
