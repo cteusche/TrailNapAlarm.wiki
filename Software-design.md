@@ -24,6 +24,8 @@ The predictions are more reliable once stage N2 sleep sets in, but without setti
 
 <img width="800" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/algo_results.png">
 
+The above results are from running sleep EEG data collected with the openBCI device through our software's implementation of YASA. A comparison of this result with one from using our own prototype can be found in the [[results section|Results]].
+
 A description of each python program file can be found under [src/readme.md](https://github.com/cteusche/TrailNapAlarm/blob/main/src/readme.md)
 
 ### PocketBeagle
