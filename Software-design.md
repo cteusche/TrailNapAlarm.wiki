@@ -14,9 +14,9 @@ More information on the raw object and how to construct one can be found in the 
 
 ### Implementation in this project
 
-A description of each python program file can be found under [src/readme.md](https://github.com/cteusche/TrailNapAlarm/blob/main/src/readme.md)
-
 <img align="right" width="270" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/dataFlowDiag.png">
+
+A description of each python program file can be found under [src/readme.md](https://github.com/cteusche/TrailNapAlarm/blob/main/src/readme.md)
 
 The flow chart to the right illustrates the basic data flow algorithm used in this device. The PocketBeagle startup routine begins a python program which starts receiving the data stream from the ADC. It writes from the buffer into WAV files in 30 second segments and continues until interrupted. Upon writing to a WAV file, it pipes the filename to the analysis.py program, which concatenates each WAV file it receives. YASA requires at least 5 minutes of data to run, so analysis.py needs at least 10 WAV files before it runs YASA. Since YASA was developed to work on a full night of sleep data, and because its sleep stage prediction of any single segment depends on the context of the segments before and after it, the predicted stage of any one segment is unreliable even after the required 5 minutes. 
 
