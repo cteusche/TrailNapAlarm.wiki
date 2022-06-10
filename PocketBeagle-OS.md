@@ -23,23 +23,24 @@ fdisk /dev/mmcblk0 # Open hardware device for sd-card
 ```
 
 `Command (m for help): p` Before Changes.
-> 
-> Disk /dev/mmcblk0: 14.4 GiB, 15489564672 bytes, 30253056 sectors
-> Units: sectors of 1 * 512 = 512 bytes
-> Sector size (logical/physical): 512 bytes / 512 bytes
-> I/O size (minimum/optimal): 512 bytes / 512 bytes
-> Disklabel type: dos
-> Disk identifier: 0x3244345d
-> 
-> Device         Boot Start     End Sectors  Size Id Type
-> /dev/mmcblk0p1 *     8192 7372799 7364608  3.5G 83 Linux
+>```
+>Disk /dev/mmcblk0: 14.4 GiB, 15489564672 bytes, 30253056 sectors
+>Units: sectors of 1 * 512 = 512 bytes
+>Sector size (logical/physical): 512 bytes / 512 bytes
+>I/O size (minimum/optimal): 512 bytes / 512 bytes
+>Disklabel type: dos
+>Disk identifier: 0x3244345d
+>
+>Device         Boot Start     End Sectors  Size Id Type
+>/dev/mmcblk0p1 *     8192 7372799 7364608  3.5G 83 Linux
+>```
 
 `Command (m for help): d` Delete the partition.
 
 `Command (m for help): n` Make new partition of full size.
 
 `Command (m for help): p` After Changes.
-> 
+>```
 >Disk /dev/mmcblk0: 14.4 GiB, 15489564672 bytes, 30253056 sectors
 >Units: sectors of 1 * 512 = 512 bytes
 >Sector size (logical/physical): 512 bytes / 512 bytes
@@ -49,18 +50,22 @@ fdisk /dev/mmcblk0 # Open hardware device for sd-card
 >
 >Device         Boot Start      End  Sectors  Size Id Type
 >/dev/mmcblk0p1       8192 30253055 30244864 14.4G 83 Linux
+>```
 
 `reboot`
 
 ### Resize filesystem on parition
 
 root@beaglebone:/home/debian# `resize2fs /dev/mmcblk0p1`
+> ```
 > resize2fs 1.44.5 (15-Dec-2018)
 > Filesystem at /dev/mmcblk0p1 is mounted on /; on-line resizing required
 > old_desc_blocks = 1, new_desc_blocks = 2
 > The filesystem on /dev/mmcblk0p1 is now 3780608 (4k) blocks long.
+> ```
 
 `df -h`
+> ```
 > Filesystem      Size  Used Avail Use% Mounted on
 > udev            215M     0  215M   0% /dev
 > tmpfs            49M  1.5M   47M   4% /run
@@ -69,6 +74,7 @@ root@beaglebone:/home/debian# `resize2fs /dev/mmcblk0p1`
 > tmpfs           5.0M     0  5.0M   0% /run/lock
 > tmpfs           242M     0  242M   0% /sys/fs/cgroup
 > tmpfs            49M     0   49M   0% /run/user/1000
+> ```
 
 Results showing the increased disk space.
 
@@ -118,3 +124,28 @@ systemd-analyze blame    # Check contribution by process.
 Measurements for default configuration.
 > Startup finished in 7.741s (kernel) + 46.584s (userspace) = 54.325s
 > graphical.target reached after 46.122s in userspace
+
+## Other Resources (UNUSED)
+
+### Super quick boot on BB angstrom
+
+[Slides](https://elinux.org/images/b/b3/Elce11_koen.pdf) on how to quick boot BeagleBoard angstrom. Different device. Maybe applicable.
+
+[Thread](https://www.reddit.com/r/embedded/comments/j7cwnn/beaglebone_boottime_reduction/) on a quick boot.
+
+### Custom boot image
+
+[Guide](http://www.blackpeppertech.com/pepper/tech-tree/boot-your-beaglebone-black-in-60-minutes/) to build custom Linux image for BB?.
+
+### Down-clock Pocket Beagle for less power draw
+
+Frequency scaling available through linux file api.
+
+```
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_available_frequencies
+cat /sys/devices/system/cpu/cpu0/cpufreq/scaling_setspeed
+```
+
+### Disconnect USB power.
+
+[Guide](https://forum.beagleboard.org/t/turn-usb-power-on-off/30700/4) that reports how to disconnect by write to internal GPIO. May have some issues.
