@@ -66,7 +66,7 @@ Afterward, the [Clamper Circuit](https://en.wikipedia.org/wiki/Clamper_(electron
 
 Testing and verification. Look at the shifting of waves in our frequency range. 1 Hz - 47 Hz Check that the amplitude is not heavily incorrect.
 
-Capacitor choice matters most at low frequencies as they get attenuated more. Todo: Look into what a higher quality capacitor does.
+Capacitor choice matters most at low frequencies as they get attenuated more. 
 
 - Measured: Sin @ 1Hz ±1V with   1µF -> 0.60 Vpp
 - Measured: Sin @ 1Hz ±1V with  10µF -> 1.36 Vpp
