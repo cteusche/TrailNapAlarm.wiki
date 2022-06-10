@@ -60,7 +60,7 @@ Use diodes to limit signal voltage to ±0.9V with diodes.
 
 Our signal is limited to 1.8 Vpp and shifted into the GND - 1.8 V range for sampling by the ADC. [Limter](https://en.wikipedia.org/wiki/Limiter) used diodes to enforce a maximum voltage difference relative to the Vg rail. Note to pick a leading resistor to keep the diode current reasonable when limiting.
 
-Afterward, the [Clamper Circuit](https://en.wikipedia.org/wiki/Clamper_(electronics)) Shifts the limited signal from the Vg ± 0.9 V range to GND - 1.8 V range. This is done with a large voltage sepa
+Afterward, the [Clamper Circuit](https://en.wikipedia.org/wiki/Clamper_(electronics)) Shifts the limited signal from the Vg ± 0.9 V range to GND - 1.8 V range. This is done with a large voltage separation
 
 ### Shifting voltage to ADC range
 
