@@ -73,7 +73,7 @@ Clamper output with a 30Hz, 3Vpp sine wave
 
 ## Power
 
-[[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/power_rails.png|alt=power]]
+<img width="700" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/power_rails.PNG">
 
 ### Battery and Charging
 
