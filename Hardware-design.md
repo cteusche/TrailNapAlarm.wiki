@@ -27,6 +27,10 @@ A driven right leg circuit is used in biomedical devices to reduce common-mode i
 
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/AD620_example.png|alt=ad620]]
 
+## PocketBeagle pinout setup
+
+<img width="700" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/PB_pinout.png">
+
 ### Shifting voltage to ADC range
 
 Use diodes to limit signal voltage to ±0.9V.
@@ -53,7 +57,7 @@ On the function generator, output a sine wave 3 Vpp and sweep frequency over 1 H
 - PBB 3.3v supply powers the ADC
 - LDO for 1.65V reference connected to circuit ground.
 - Diodes on the ASD1115 chip can handle GND-0.3 and VCC+0.3 with total range (3.3+0.3+0.3)/2 = ±1.95
-- For onboard ADC use ±0.9V setup.
+- For onboard ADC use ±0.9V setup described above.
 
 ### Problems with the PBB Power
 
