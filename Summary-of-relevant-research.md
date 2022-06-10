@@ -6,7 +6,9 @@ The main areas of research for this project were electroencephalography (EEG), s
 
 Electroencephalography (EEG) is the measurement of brain waves via electrical activity. EEG signals from brain waves usually have an amplitude on the order of 10 - 100 &#956;V and a bandwidth of 0.1 - 50 Hz. Brain wave activity can be useful for detecting certain activities a person is engaged in, but there is often significant noise obscuring the useful EEG signals. 
 
-Electrode sites FP1 and FP2 (on the forehead) were chosen since they are optimal for detecting heart rate, as well as sleep spindles and k-complexes during N2 stage [[[1]|Citations]]. 
+Electrode sites FP1 and FP2 (on the forehead) were chosen since they are optimal for detecting heart rate, as well as sleep spindles and k-complexes during N2 stage [[[1]|Citations]].
+
+The documentation for this project uses the term "epoch" to refer to 30 second segments of an EEG recording. This is standard within the sleep study research community, and built in to how the python libraries used in this project automatically segment EEG recordings for analysis.
 
 Originally heart-rate monitoring was considered a potential method for sleep stage detection. This project focuses on using EEG signals for sleep stage detection, but there are new developments in using only heart-rate monitoring for this purpose. One such study provides a method for sleep stage detection using just a heart rate signal, with a theoretical recognition rate for N2 stage of 90% [[[3]|Citations]]. We did not pursue this method since we found less software resources available, however this method should be considered for future development of this project.
 
