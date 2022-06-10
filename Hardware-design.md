@@ -31,6 +31,14 @@ A driven right leg circuit is used in biomedical devices to reduce common-mode i
 
 <img width="700" src="https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/PB_pinout.png">
 
+The pins labeled with cyan indicate alternate pinouts used for the breadboard prototype and not the PBC design.
+
+### Problems with the PBB Power
+
+PBB's ground is at 5V relative to supply ground when connected by USB to a desktop computer. PBB's Vcc is at 8.3 V relative to supply ground. This makes mixing the grounds while charging difficult. We are unable to merge the PBB ground and the supply ground. Probably this will go away when portable.
+
+https://forum.beagleboard.org/t/pocketbeagle-power-problems/2250
+
 ### Shifting voltage to ADC range
 
 Use diodes to limit signal voltage to ±0.9V.
@@ -58,12 +66,6 @@ On the function generator, output a sine wave 3 Vpp and sweep frequency over 1 H
 - LDO for 1.65V reference connected to circuit ground.
 - Diodes on the ASD1115 chip can handle GND-0.3 and VCC+0.3 with total range (3.3+0.3+0.3)/2 = ±1.95
 - For onboard ADC use ±0.9V setup described above.
-
-### Problems with the PBB Power
-
-PBB's ground is at 5V relative to supply ground when connected by USB to a desktop computer. PBB's Vcc is at 8.3 V relative to supply ground. This makes mixing the grounds while charging difficult. We are unable to merge the PBB ground and the supply ground. Probably this will go away when portable.
-
-https://forum.beagleboard.org/t/pocketbeagle-power-problems/2250
 
 ### Battery and Charging
 
