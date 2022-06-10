@@ -5,6 +5,7 @@ Welcome to the TrailNapAlarm wiki!
 The purpose of this project was to design and test a wearable device which can monitor the wearer’s stages of sleep and wake them from a short (10-20 minute) nap after N1 stage sleep, but before REM. This requirement puts the optimal time of awakening during the N2 stage of sleep [[[2]|Citations]].
 
 The device should fit within a lightweight and unobtrusive headband or hat that passively monitors a person’s brain waves while worn. It works without user interaction. The device monitors via two electrode probes within the headband on the forehead at locations FP1 and FP2 [[ [1]|Citations ]] and a reference probe connected to the earlobe. The device continuously monitors brain wave signals while in operation.
+
 These signals are passed to a microcontroller within the headband to process and detect when the user is sleeping, and what stage of sleep they are currently in. It allows the user to sleep for a minimum set nap duration before it checks whether 3 minutes of N2 stage sleep has been detected or whether the maximum sleep duration has been achieved before waking the user. They are then awoken using a small vibrating motor and sound.
 
 ### Table of Contents
