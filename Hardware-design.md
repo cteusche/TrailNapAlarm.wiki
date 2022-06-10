@@ -23,6 +23,8 @@ Each stage of the 2nd order filter has a calculated gain of 26.
 
 ### Driven Right Leg circuit (DRL)
 
+[[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/drl_ckt.png|alt=drivenrightleg]]
+
 A driven right leg circuit is used in biomedical devices to reduce common-mode interference. In this device, the DRL is connected between the RG pins of the AD620 and an earlobe of the user. This connection reduces the effects of electromagnetic interference, such as power line noise. The connection to the body can be placed elsewhere, but this device was tested with an ear clip. The datasheet for the AD620 shows an example of its use in an ECG system, similar to ours:
 
 [[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/AD620_example.png|alt=ad620]]
@@ -68,6 +70,10 @@ Clamper output with a 30Hz, 3Vpp sine wave
 - LDO for 1.65V reference connected to circuit ground.
 - Diodes on the ASD1115 chip can handle GND-0.3 and VCC+0.3 with total range (3.3+0.3+0.3)/2 = ±1.95
 - For onboard ADC use ±0.9V setup described above.
+
+## Power
+
+[[https://github.com/cteusche/TrailNapAlarm/blob/main/res/figures/docFigs/power rai.png|alt=power]]
 
 ### Battery and Charging
 
