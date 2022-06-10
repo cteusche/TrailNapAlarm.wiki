@@ -58,7 +58,9 @@ We used an input sine wave from the signal generator in our frequency range [1 t
 
 On the function generator, output a sine wave 3 Vpp and sweep frequency over 1 Hz - 47 Hz range. Function Generator inputs into Limiter stage. Check that Vpp is not degraded. Probe/Mirror output of function generator. Probe output of clamper stage. Load [setup file](https://github.com/cteusche/TrailNapAlarm/blob/main/openchoice/TestCheckClamperOutput.set) into scope. Zoom in range for long frequencies.
 
-![Clamper Output with 30 Hz wave](https://github.com/cteusche/TrailNapAlarm/blob/main/openchoice/TestCheckClamperOutput.bmp)
+<img width="700" src="https://github.com/cteusche/TrailNapAlarm/blob/main/openchoice/TestCheckClamperOutput.bmp">
+
+Clamper output with a 30Hz, 3Vpp sine wave
 
 ### Sampling data ADS1115 ADC
 
